@@ -1,6 +1,6 @@
 ---
 name: bad-pattern
-description: Document something to avoid, with the correct alternative, in patterns/bad/anti-patterns.md. Use when the user says "don't do X" or corrects a recurring mistake.
+description: Document something to avoid, with the correct alternative, in patterns/bad/anti-patterns.md. Use when the user asks to record something to avoid or a correction of a recurring mistake.
 allowed-tools: Read, Glob, Grep, Write, Edit
 ---
 

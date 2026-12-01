@@ -13,7 +13,7 @@ Record architectural choices an agent introduces on its own authority as **Propo
 
 **Constraints:**
 - Proposed covers only agent-originated choices later code depends on (datastore, queue, protocol, data format, cross-module convention, or a dependency `boundaries.md` does not put under Ask First). Ask First items are asked, not proposed. onboard and setup-repo never write Proposed.
-- Only a human accepts: the reviewer sets `status: Active`, typically within the PR, and the merge approves it. A validate finding is not acceptance. Proposed and Draft are not authority. A rejected Proposed ADR is deleted and its number is not reused.
+- Only a human accepts, by an explicit yes; no one has to edit the file. The agent lists each Proposed ADR it wrote, in a line or two, in the reply that ends its turn without waiting; otherwise the reviewer finds the file. It sets Active on explicit acceptance. A merge or a validate finding is not acceptance, since repositories may auto-merge without human review. Proposed and Draft are not authority. A rejected Proposed ADR is deleted and its number is not reused.
 - `ADR-TBD:` code comments mark placeholder choices an agent could not make without human input; otherwise the agent asks.
 - `**Enforced by:**` is the last line of Decision; `## Risk` sits after Consequences and before Related; `**Revisit when:**` is the last line of the file. All are optional; existing ADRs stay valid.
 - Risk tracking is off unless `docs/specs/risk-owners.md` exists. Agents never create the roster or a Risk section without an explicit user request, and Risk owners come only from the roster.

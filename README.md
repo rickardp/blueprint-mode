@@ -115,7 +115,8 @@ names or invocation syntax. Selecting a skill does not authorize work beyond you
 | “Record our PostgreSQL choice because we need transactions.” | Capture a decision and its rationale |
 | “Replace ADR-012 with this new approach.” | Rewrite ADR-012; explain the previous option and why it changed |
 | “We accept this risk for ADR-012; track it.” | Add a Risk section with owner and review date (opt-in) |
-| “Users must be able to export their data.” | Record a requirement |
+| “Users must be able to export their data.” | Keep working; end the reply with `Not recorded: export requirement` |
+| “Record it.” (or “record the export requirement”, “record both”) | Record the noted requirement |
 | “Save this implementation as an example to follow.” | Capture a good pattern |
 | “Document why we should avoid this pattern.” | Capture an anti-pattern |
 | “Save the decisions from this conversation.” | Persist agreed intent and progress |
@@ -130,6 +131,19 @@ scripts, or dependencies. Skills are written for current models: they state the 
 only for rationale they cannot find, and the generated `CLAUDE.md` routes an agent to the right
 document when a change touches it rather than demanding every file be read before every edit
 (see [ADR-006](docs/adrs/006-skills-and-repo-files-only.md)).
+
+### Changes in 2.3.0
+
+Decisions stated in chat no longer trigger recording on their own. The agent keeps working and ends
+its reply with a one-line note, once per item, of what could be recorded; files are written only when you ask
+("record it"). Agent-introduced architectural choices are still recorded as Proposed ADRs. You accept one by
+saying so; a merge alone does not.
+
+A request that contradicts an Active ADR is raised as a conflict instead of being built. A lasting exception you
+decide goes in the ADR's Exceptions; an experiment leaves the ADR unchanged and is marked with a code comment.
+
+Rerun onboard to refresh the generated agent instructions in existing repos. A repo with only `CLAUDE.md` gets
+its content moved unchanged to `AGENTS.md`, with `CLAUDE.md` importing it, so Codex reads the same instructions.
 
 ### Changes in 2.2.0
 

@@ -1,6 +1,6 @@
 ---
 name: require
-description: Add a functional or non-functional requirement to docs/specs. Use when the user states what the product must do or a measurable target such as latency, uptime, or a security constraint.
+description: Add a functional or non-functional requirement to docs/specs. Use when the user asks to record what the product must do or a measurable target such as latency, uptime, or a security constraint.
 allowed-tools: Read, Glob, Grep, Write, Edit
 ---
 

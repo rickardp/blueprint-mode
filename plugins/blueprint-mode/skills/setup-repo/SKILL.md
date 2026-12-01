@@ -12,7 +12,7 @@ Formats and working style are in `../_templates/TEMPLATES.md` (relative to this 
 
 1. Extract everything from the argument: name, description, runtime, framework, database, and any rationale ("team knows X" is rationale for X). Ask once, in a single message, for what is still missing, and accept "create now" with defaults for the rest.
 2. Infer sensible defaults for what is unspecified: the runtime's common framework, its standard test runner, and a database driver if a database was named. Rationale defaults to "Team preference". Add only dependencies that were requested or are the de facto standard.
-3. Detect an existing agent instructions file per `agent-file-detection`; default to creating `CLAUDE.md`.
+3. Detect an existing agent instructions file per `agent-file-detection`; with none, create `AGENTS.md` and an importing `CLAUDE.md` as that section says.
 4. Create:
    - `docs/adrs/` with one Active ADR per stack choice; defaults the user accepted are accepted choices, never Proposed
    - `docs/specs/product.md`, `boundaries.md` from the template

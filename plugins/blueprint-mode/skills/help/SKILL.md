@@ -34,7 +34,8 @@ Users describe the outcome; the agent selects the skill. Explain workflows witho
 | “Record our PostgreSQL choice because we need transactions.” | Capture a decision and its rationale |
 | “Replace ADR-012 with this new approach.” | Rewrite ADR-012; explain the previous option and why it changed |
 | “We accept this risk for ADR-012; track it.” | Add a Risk section with owner and review date (opt-in) |
-| “Users must be able to export their data.” | Record a requirement |
+| “Users must be able to export their data.” | Keep working; end the reply with `Not recorded: export requirement` |
+| “Record it.” (or “record the export requirement”, “record both”) | Record the noted requirement |
 | “Save this implementation as an example to follow.” | Capture a good pattern |
 | “Document why we should avoid this pattern.” | Capture an anti-pattern |
 | “Save the decisions from this conversation.” | Persist agreed intent and progress |
@@ -45,7 +46,7 @@ Users describe the outcome; the agent selects the skill. Explain workflows witho
 
 ## Workflow
 
-Ask to set up or upgrade Blueprint once. State decisions and reasons as they arise, and ask to record requirements or patterns. Ask to save agreed intent from a conversation or check changes against documented decisions. Changed decisions are rewritten in place with their number preserved; Options Considered explains the previous option and why it changed. Git preserves earlier contents and retired decisions; unresolved conflicts remain explicit. When an agent makes an architectural choice no ADR covers, it records it as Proposed; only a human accepts it (set it Active, for example in the PR) or rejects it (the file is deleted). Proposed and Draft ADRs are not authority.
+Ask to set up or upgrade Blueprint once. State decisions and reasons as they arise, and ask to record requirements or patterns. Ask to save agreed intent from a conversation or check changes against documented decisions. Changed decisions are rewritten in place with their number preserved; Options Considered explains the previous option and why it changed. Git preserves earlier contents and retired decisions; unresolved conflicts remain explicit. When an agent makes an architectural choice no ADR covers, it records it as Proposed; only a human accepts it (say so, and the agent sets it Active) or rejects it (the file is deleted). Proposed and Draft ADRs are not authority.
 
 ## Risk tracking
 
